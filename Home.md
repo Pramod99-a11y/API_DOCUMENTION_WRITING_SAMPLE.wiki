@@ -1,0 +1,1 @@
+Welcome to the API_DOCUMENTION_WRITING_SAMPLE wiki!
